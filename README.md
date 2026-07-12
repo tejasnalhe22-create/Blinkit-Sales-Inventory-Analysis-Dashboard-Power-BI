@@ -25,4 +25,6 @@ The dashboard enables stakeholders to quickly identify high-performing outlets, 
 
 ### Dashboard Preview
 <img width="1211" height="682" alt="image" src="https://github.com/user-attachments/assets/5eb87e84-3299-4837-8b24-7a5f680a8094" />
+<img width="1200" height="682" alt="Blinkit_Dashboard1" src="https://github.com/user-attachments/assets/f4650e36-d214-4ae3-a6f0-f43f770330d7" />
+
 
